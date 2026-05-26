@@ -1,0 +1,6 @@
+{
+  "name": "PDF Sesli Kitap Asistanı",
+  "description": "Yüklediğiniz PDF dosyalarını akıllı bir şekilde analiz edip, bölüm ve sayfa bilgileriyle birlikte size birer dakikalık sesli parçalar halinde okuyan bir yapay zeka uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
